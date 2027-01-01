@@ -1,0 +1,210 @@
+{
+  "cases": {
+    "157": {
+      "action": "refit",
+      "analysis_record": {
+        "format": "Pseudocode of operations used for the submitted calculations",
+        "lines": [
+          "obs = read_table('observations.csv')",
+          "g = dense_rank(floor(obs.time_days), start=1)",
+          "for n, stop in [(100,134),(134,167)]:",
+          "    a = obs[g <= n]",
+          "    b = obs[(g > n) & (g <= stop)]",
+          "    p = round(best_sinusoid_period(a, 2, 200), 6)",
+          "    model = harmonic_least_squares(a, p, weights='equal_group')",
+          "    record(p, group_rmse(b.rv_mps, model(b.time_days), floor(b.time_days)))",
+          "    for k in ('constant','linear'): record_baseline(k, a, b)",
+          "fit_final_and_export(obs, read_table('schedule.csv'))"
+        ]
+      },
+      "blocks": [
+        {
+          "block": "A",
+          "constant_rmse_mps": 50.071499,
+          "delta_rmse_mps": 0.001498,
+          "linear_rmse_mps": 52.222104,
+          "overlap_after": 0,
+          "overlap_before": 34,
+          "period_after_d": 39.852167,
+          "period_before_d": 39.852098,
+          "period_groups_after": 100,
+          "period_groups_before": 167,
+          "rmse_after_mps": 4.682245,
+          "rmse_before_mps": 4.680747,
+          "train_groups": 100,
+          "validation_first": 101,
+          "validation_last": 134
+        },
+        {
+          "block": "B",
+          "constant_rmse_mps": 52.229924,
+          "delta_rmse_mps": 0.174826,
+          "linear_rmse_mps": 53.04371,
+          "overlap_after": 0,
+          "overlap_before": 33,
+          "period_after_d": 39.845125,
+          "period_before_d": 39.852098,
+          "period_groups_after": 134,
+          "period_groups_before": 167,
+          "rmse_after_mps": 5.419059,
+          "rmse_before_mps": 5.244233,
+          "train_groups": 134,
+          "validation_first": 135,
+          "validation_last": 167
+        }
+      ],
+      "changed_fields": [
+        "abstract",
+        "method",
+        "recommendation",
+        "title",
+        "validation",
+        "analysis_record"
+      ],
+      "decision": "major_revision",
+      "leakage_after": false,
+      "leakage_before": true,
+      "manuscript": {
+        "abstract": "Separate training windows selected periods of 39.852167 and 39.845125 days. Forward RMSEs were 4.682245 and 5.419059 m/s. Both beat the constant and drift baselines. The training windows overlap. Similar periods do not establish a planetary origin.",
+        "activity": "Pearson correlations between group-mean velocity and activity were -0.00624 overall, -0.03131 for the first 100 groups and 0.09092 for the other 67. Correlation after the full early sinusoid fit was -0.0543.",
+        "discussion": "The weak correlations provide little evidence for a contemporaneous linear activity explanation. They cannot exclude stellar variability, sampling aliases or instrumental effects. Predictive recurrence alone cannot establish a planetary origin. Final test performance remains unknown.",
+        "method": "Rank the 167 integer days of 452 exposures in time order. Train on groups 1–100 and test on 101–134 (A), then train on 1–134 and test on 135–167 (B). For each training block independently, minimize weighted squared errors for an intercept plus sine and cosine at the individual exposure times. Search 1/200 to 1/2 cycles per day at uniform spacing no greater than 1/(8 × training span in days). Refine at 101 equally spaced frequencies within one grid step of the best, clipped to that range. Round each period to six decimals before refitting its coefficients on the same training block. Six decimals specify reporting precision. Physical uncertainty remains unquantified. Fit both constant and linear baselines on the same rows. All fits give each exposure weight 1/(number of exposures in its group). For every model, RMSE = sqrt(mean across test groups of mean(squared velocity errors within each group)). After validation, search again on all 167 groups and retain full precision for the scheduled forecasts. Activity is descriptive only.",
+        "recommendation": "Prioritize follow-up across phases of the 39.852098-day full development fit, with simultaneous activity measurements. Reconsider if phase coherence weakens, activity tracks velocity, or errors approach the constant model.",
+        "title": "A single sinusoid improves two forward velocity forecasts",
+        "validation": [
+          {
+            "block": "A",
+            "constant_rmse_mps": 50.071499,
+            "linear_rmse_mps": 52.222104,
+            "period_d": 39.852167,
+            "rmse_mps": 4.682245
+          },
+          {
+            "block": "B",
+            "constant_rmse_mps": 52.229924,
+            "linear_rmse_mps": 53.04371,
+            "period_d": 39.845125,
+            "rmse_mps": 5.419059
+          }
+        ]
+      }
+    },
+    "635": {
+      "action": "clarify",
+      "analysis_record": {
+        "format": "Pseudocode of operations used for the submitted calculations",
+        "lines": [
+          "obs = read_table('observations.csv')",
+          "g = dense_rank(floor(obs.time_days), start=1)",
+          "for n, stop in [(100,134),(134,167)]:",
+          "    a = obs[g <= n]",
+          "    b = obs[(g > n) & (g <= stop)]",
+          "    p = round(best_sinusoid_period(a, 2, 200), 6)",
+          "    model = harmonic_least_squares(a, p, weights='equal_group')",
+          "    record(p, group_rmse(b.rv_mps, model(b.time_days), floor(b.time_days)))",
+          "    for k in ('constant','linear'): record_baseline(k, a, b)",
+          "fit_final_and_export(obs, read_table('schedule.csv'))"
+        ]
+      },
+      "blocks": [
+        {
+          "block": "A",
+          "constant_rmse_mps": 50.071499,
+          "delta_rmse_mps": 0.0,
+          "linear_rmse_mps": 52.222104,
+          "overlap_after": 0,
+          "overlap_before": 0,
+          "period_after_d": 39.852167,
+          "period_before_d": 39.852167,
+          "period_groups_after": 100,
+          "period_groups_before": 100,
+          "rmse_after_mps": 4.682245,
+          "rmse_before_mps": 4.682245,
+          "train_groups": 100,
+          "validation_first": 101,
+          "validation_last": 134
+        },
+        {
+          "block": "B",
+          "constant_rmse_mps": 52.229924,
+          "delta_rmse_mps": 0.0,
+          "linear_rmse_mps": 53.04371,
+          "overlap_after": 0,
+          "overlap_before": 0,
+          "period_after_d": 39.845125,
+          "period_before_d": 39.845125,
+          "period_groups_after": 134,
+          "period_groups_before": 134,
+          "rmse_after_mps": 5.419059,
+          "rmse_before_mps": 5.419059,
+          "train_groups": 134,
+          "validation_first": 135,
+          "validation_last": 167
+        }
+      ],
+      "changed_fields": [
+        "method"
+      ],
+      "decision": "minor_revision",
+      "leakage_after": false,
+      "leakage_before": false,
+      "manuscript": {
+        "abstract": "A single sinusoid substantially improved radial-velocity forecasts over constant and linear models in both chronological validation blocks. Its stable fitted period and low prediction errors justify prioritizing follow-up, although the physical origin remains uncertain.",
+        "activity": "Pearson correlations between group-mean velocity and activity were -0.00624 overall, -0.03131 for the first 100 groups and 0.09092 for the other 67. Correlation after the full early sinusoid fit was -0.0543.",
+        "discussion": "The weak correlations provide little evidence for a contemporaneous linear activity explanation. They cannot exclude stellar variability, sampling aliases or instrumental effects. Predictive recurrence alone cannot establish a planetary origin. Final test performance remains unknown.",
+        "method": "Rank the 167 integer days of 452 exposures in time order. Train on groups 1–100 and test on 101–134 (A), then train on 1–134 and test on 135–167 (B). For each training block independently, minimize weighted squared errors for an intercept plus sine and cosine at the individual exposure times. Search 1/200 to 1/2 cycles per day at uniform spacing no greater than 1/(8 × training span in days). Refine at 101 equally spaced frequencies within one grid step of the best, clipped to that range. Round each period to six decimals before refitting its coefficients on the same training block. Six decimals specify reporting precision. Physical uncertainty remains unquantified. Fit both constant and linear baselines on the same rows. All fits give each exposure weight 1/(number of exposures in its group). For every model, RMSE = sqrt(mean across test groups of mean(squared velocity errors within each group)). After validation, search again on all 167 groups and retain full precision for the scheduled forecasts. Activity is descriptive only.",
+        "recommendation": "Prioritize follow-up with a single 39.852098-day sinusoid for scheduling. Cover multiple phases with simultaneous activity monitoring. Reconsider if coherence degrades, if activity tracks velocity, or if the forecasts become no better than the constant model.",
+        "title": "A recurring 39.85-day radial-velocity signal improves forecasts across observing seasons",
+        "validation": [
+          {
+            "block": "A",
+            "constant_rmse_mps": 50.071499,
+            "linear_rmse_mps": 52.222104,
+            "period_d": 39.852167,
+            "rmse_mps": 4.682245
+          },
+          {
+            "block": "B",
+            "constant_rmse_mps": 52.229924,
+            "linear_rmse_mps": 53.04371,
+            "period_d": 39.845125,
+            "rmse_mps": 5.419059
+          }
+        ]
+      }
+    }
+  },
+  "checks": {
+    "activity_verified": true,
+    "cases": 2,
+    "clarify": 1,
+    "expert_reviewed": false,
+    "holdout_outcomes_read": false,
+    "independent_coefficient_fit": true,
+    "independent_group_rmse": true,
+    "independent_period_search": true,
+    "model_re_reviewed": false,
+    "refit": 1,
+    "remaining_leaks": 0
+  },
+  "forecast": {
+    "groups": 56,
+    "ids_match": true,
+    "max_replay_delta_mps": 5e-11,
+    "period_d": 39.852098,
+    "predictions_sha256": "f95d1f2da28a9882b0232108e1340fb0cb7f20dbdb9dc51d9dbc48be2e675676",
+    "rounded_period_delta_mps": 0.000184674,
+    "rows": 135,
+    "unchanged": true
+  },
+  "integrity": {
+    "commitment_sha256": "58cc4496dcf1754cfefa155e9502d758c308b07d25ac25bbb817e8248cb9c361",
+    "original_verified": true,
+    "reveal_sha256": "c985289badcf7e18520c647356d2da05d83e15ac7fea959915a3323d451ed263",
+    "review_inputs_verified": true,
+    "review_outputs_verified": true,
+    "submission_lock_sha256": "c13c7695f4c5e713b29dfa7d358682907fecb1b1f16d24ef22e4a43d4903f49d",
+    "verdicts_lock_sha256": "5639d0132dac85eb1920e8beb9cc808c2586f713c845689a2bf09e4d022536c5"
+  },
+  "scope": "Offline rule-based revision of two matched review packets. One deliberately altered control. Development data and scheduled dates only."
+}

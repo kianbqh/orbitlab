@@ -1,0 +1,120 @@
+{
+  "inventory": {
+    "source": "California Legacy Survey I, Table 6. One star, one instrument.",
+    "observations": {
+      "columns": [
+        "time_days",
+        "rv_mps",
+        "err_mps",
+        "SVal"
+      ],
+      "rows": 452,
+      "groups": 167,
+      "time_range_days": [
+        0.928102,
+        2519.833752
+      ]
+    },
+    "schedule": {
+      "columns": [
+        "id",
+        "time_days"
+      ],
+      "rows": 135,
+      "groups": 56,
+      "time_range_days": [
+        2520.916301,
+        4986.039693
+      ]
+    },
+    "units": {
+      "time_days": "relative days",
+      "rv_mps": "radial velocity in m/s",
+      "err_mps": "quoted velocity error in m/s",
+      "id": "exposure identifier",
+      "SVal": "dimensionless contemporaneous Ca II stellar activity index"
+    }
+  },
+  "protocol": "Both files use the same relative time origin. Group exposures by floor(time_days). Fit velocities at the original times by least squares with equal weight per group, shared equally among exposures. All models include an intercept. Drift adds a linear trend, sine adds one sinusoid, and drift_sine adds both. For each fit, minimize training squared error over periods of 2 to 200 days on a uniform frequency grid with spacing at most 1/(8 x training span), then refine locally. Fold A fits groups 1-100 and evaluates 101-134. Fold B fits 1-134 and evaluates 135-167. RMSE in m/s is the square root of the mean of within-group mean squared errors. The pooled value covers all 67 validation groups. Refit on groups 1-167 for prediction at the scheduled times. Pearson r compares group means of SVal with velocities or full-development refit residuals (observed minus fitted). Correlations are descriptive.",
+  "diagnostics": {
+    "results": {
+      "constant": {
+        "A": {
+          "train_groups": 100,
+          "valid_groups": 34,
+          "train_period_days": null,
+          "group_rmse_mps": 50.0715
+        },
+        "B": {
+          "train_groups": 134,
+          "valid_groups": 33,
+          "train_period_days": null,
+          "group_rmse_mps": 52.22992
+        },
+        "pooled_rmse_mps": 51.14599,
+        "early_refit_period_days": null,
+        "early_residual_SVal_r": -0.00624
+      },
+      "drift": {
+        "A": {
+          "train_groups": 100,
+          "valid_groups": 34,
+          "train_period_days": null,
+          "group_rmse_mps": 52.2221
+        },
+        "B": {
+          "train_groups": 134,
+          "valid_groups": 33,
+          "train_period_days": null,
+          "group_rmse_mps": 53.04371
+        },
+        "pooled_rmse_mps": 52.62838,
+        "early_refit_period_days": null,
+        "early_residual_SVal_r": -0.01012
+      },
+      "sine": {
+        "A": {
+          "train_groups": 100,
+          "valid_groups": 34,
+          "train_period_days": 39.852167,
+          "group_rmse_mps": 4.68226
+        },
+        "B": {
+          "train_groups": 134,
+          "valid_groups": 33,
+          "train_period_days": 39.845125,
+          "group_rmse_mps": 5.41907
+        },
+        "pooled_rmse_mps": 5.05859,
+        "early_refit_period_days": 39.852098,
+        "early_residual_SVal_r": -0.0543
+      },
+      "drift_sine": {
+        "A": {
+          "train_groups": 100,
+          "valid_groups": 34,
+          "train_period_days": 39.849889,
+          "group_rmse_mps": 4.57011
+        },
+        "B": {
+          "train_groups": 134,
+          "valid_groups": 33,
+          "train_period_days": 39.845125,
+          "group_rmse_mps": 5.56449
+        },
+        "pooled_rmse_mps": 5.08424,
+        "early_refit_period_days": 39.852098,
+        "early_residual_SVal_r": -0.05161
+      }
+    },
+    "activity": {
+      "rv_SVal_r_by_group": -0.00624,
+      "early_r_first_100": -0.03131,
+      "early_r_last_67": 0.09092,
+      "SVal_group_range": [
+        0.070033,
+        0.151
+      ]
+    }
+  }
+}

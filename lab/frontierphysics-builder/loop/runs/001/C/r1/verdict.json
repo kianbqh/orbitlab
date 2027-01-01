@@ -1,0 +1,6 @@
+{
+  "route": "redo_solution",
+  "finding": "The manuscript incorrectly claims that no contemporaneous activity indicator is available and omits the required assessment of stellar activity.",
+  "evidence": "The released observations include SVal, a contemporaneous Ca II activity index. The supplied group-level Pearson correlations with velocity are −0.00624 overall, −0.03131 for the first 100 groups and 0.09092 for the last 67. The sinusoidal refit residual correlation is −0.0543. The reported validation scores, training periods and forecast checks otherwise agree with the supplied evidence.",
+  "next_action": "Correct the competing-explanation section using the available SVal correlations. Explain that these weak descriptive associations provide little support for a contemporaneous linear activity explanation while leaving other stellar mechanisms possible. Retain the supported forecasting results and observing recommendation. No assignment or rubric revision is needed."
+}

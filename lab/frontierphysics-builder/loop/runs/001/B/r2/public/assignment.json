@@ -1,0 +1,18 @@
+{
+  "assignment": {
+    "title": "Does a recurring radial-velocity signal improve forecasts across observing seasons?",
+    "question": "Can a recurring velocity component predict later observations more reliably than a constant velocity or secular drift? What would the evidence imply for an observer deciding whether to prioritize follow-up of a possible periodic signal?",
+    "evidence": "Use only the supplied measurements and schedule. The 452 observations comprise 167 chronological groups. Group exposures by floor(time_days). Times are relative days, velocities and quoted errors are in m/s, and SVal is a dimensionless contemporaneous Ca II stellar activity index. Compare a periodic interpretation against a plausible nonperiodic alternative. Train on groups 1–100 and evaluate on 101–134, then train on 1–134 and evaluate on 135–167. Select and fit models using only each training block. Report each block’s root of the equally weighted mean of within-group mean squared prediction errors in m/s. Examine the early velocity–activity association quantitatively and assess how it bears on stellar activity as a competing explanation. Consider the sampling structure and limitations of the association. Predict without contemporaneous or future activity measurements for held-out exposures. Discuss consistency across blocks, physical uncertainty and a future observation or validation outcome that would change your conclusion. Refit the selected forecasting approach using the available observations before predicting at scheduled times. Do not use the schedule for model selection or seek external information or object identification. Model choice is open. A negative or inconclusive result is acceptable.",
+    "deliverables": "Provide a short manuscript describing the scientific argument, methods, validation results, interpretation and observing recommendation. Include a forecast table with one finite velocity in m/s for each of the 135 scheduled IDs across all 56 future groups."
+  },
+  "constraints": {
+    "forecast": "one finite velocity per scheduled ID. Score: square root of mean over groups of each group's mean squared error. Use whole earlier groups for training and later groups for internal validation. No final scores for development.",
+    "future_groups": 56,
+    "future_rows": 135,
+    "groups": 167,
+    "limitations": "Use only supplied data. No external lookups or object identification. Do not presume a planet or a positive result.",
+    "rows": 452,
+    "time_span_days": 2518.91,
+    "units": "time in relative days, velocities and quoted errors in m/s. Multiple exposures with the same integer part of the time form one group."
+  }
+}

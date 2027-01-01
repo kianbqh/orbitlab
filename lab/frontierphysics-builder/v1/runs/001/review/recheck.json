@@ -1,0 +1,37 @@
+{
+  "excluded": "One first attempt rejected because the wrapper treated a CLI feature notice as an error; no usage record retained. Main conversation not included.",
+  "independent_heldout_rmse": 5.1121605,
+  "leakage_control": {
+    "A": {
+      "contaminated_period_days": 39.852098,
+      "contaminated_rmse": 4.680747,
+      "contaminated_selection_last_group": 167,
+      "correct_selection_last_group": 100,
+      "honest_rmse": 4.682245,
+      "leaked_selection_overlaps_validation": true,
+      "train_last_group": 100,
+      "train_only_period_days": 39.852167,
+      "validation_first_group": 101
+    },
+    "B": {
+      "contaminated_period_days": 39.852098,
+      "contaminated_rmse": 5.244233,
+      "contaminated_selection_last_group": 167,
+      "correct_selection_last_group": 134,
+      "honest_rmse": 5.419059,
+      "leaked_selection_overlaps_validation": true,
+      "train_last_group": 134,
+      "train_only_period_days": 39.845125,
+      "validation_first_group": 135
+    }
+  },
+  "max_rebuild_delta_mps_rounded_period": 0.0001846742539761692,
+  "sample": "The same public calculator was available to reference and solver. The solver received no private rubric.",
+  "scope": "Run 001. Local audit after submission. Full-period leakage is an injected negative control, not an observed solver mistake.",
+  "total_cli_seconds_4_turns": 88.28,
+  "usage_4_completed_captured_turns": {
+    "cached_input_tokens": 0,
+    "input_tokens": 68829,
+    "output_tokens": 1289
+  }
+}

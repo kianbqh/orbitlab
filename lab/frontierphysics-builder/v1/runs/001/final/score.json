@@ -1,0 +1,13 @@
+{
+  "audit_lock": "d0b00d8088132e0c9e47e05a51c48983c36fe613474b90112634199301ccdf38",
+  "catalog": "https://doi.org/10.26093/cds/vizier/bb-7z-8",
+  "groups": 56,
+  "method": "sine",
+  "paper": "https://arxiv.org/abs/2105.11583",
+  "rmse_mps": 5.1121605,
+  "rows": 135,
+  "source_sha256": "c30032daed3bec8bac0cac5f6b9704645de3503717f7e74ed85e8636411abcd3",
+  "submission_lock": "c13c7695f4c5e713b29dfa7d358682907fecb1b1f16d24ef22e4a43d4903f49d",
+  "training_drift_rmse_mps": 50.4501581,
+  "training_mean_rmse_mps": 47.0077652
+}

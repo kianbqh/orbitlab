@@ -1,0 +1,10 @@
+{
+  "challenge": "Stress-test the rubric with a submission that selects its period using all 167 early groups before evaluating both validation blocks. Even if its reported errors closely match the reference, the rubric should flag temporal leakage.",
+  "environment": "none",
+  "finding": "The task, grading guide and submission are consistent with the supplied evidence. Development results support prioritizing follow-up while leaving the signal’s physical origin and future predictive accuracy unresolved.",
+  "grading": "none",
+  "route": "accept_for_expert_review",
+  "rubric": "none",
+  "solver": "none",
+  "task": "none"
+}

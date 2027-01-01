@@ -1,0 +1,204 @@
+{
+  "B": [
+    {
+      "index": 1,
+      "edge": "start",
+      "node": "source",
+      "ver": "第 1 轮",
+      "title": "研究材料"
+    },
+    {
+      "index": 2,
+      "edge": "fork",
+      "node": "task",
+      "ver": "第 1 轮",
+      "title": "公开题目"
+    },
+    {
+      "index": 3,
+      "edge": "fork",
+      "node": "reference",
+      "ver": "第 1 轮",
+      "title": "私有判据"
+    },
+    {
+      "index": 4,
+      "edge": "solve",
+      "node": "solver",
+      "ver": "第 1 轮",
+      "title": "从公开材料独立试做"
+    },
+    {
+      "index": 5,
+      "edge": "merge",
+      "node": "evaluation",
+      "ver": "第 1 轮",
+      "title": "退回任务"
+    },
+    {
+      "index": 6,
+      "edge": "return",
+      "node": "evaluation",
+      "ver": "第 1 轮",
+      "title": "退回出题方"
+    },
+    {
+      "index": 7,
+      "edge": "return",
+      "node": "task",
+      "ver": "第 1 轮",
+      "title": "编辑者决策"
+    },
+    {
+      "index": 8,
+      "edge": "fork",
+      "node": "reference",
+      "ver": "第 1 轮",
+      "title": "6 处变更"
+    },
+    {
+      "index": 9,
+      "edge": "fork",
+      "node": "task",
+      "ver": "第 2 轮",
+      "title": "封存新版题包"
+    },
+    {
+      "index": 10,
+      "edge": "retry",
+      "node": "solver",
+      "ver": "第 2 轮",
+      "title": "新会话重新试做"
+    },
+    {
+      "index": 11,
+      "edge": "merge",
+      "node": "evaluation",
+      "ver": "第 2 轮",
+      "title": "待专家复核"
+    },
+    {
+      "index": 12,
+      "edge": "escalate",
+      "node": "expert",
+      "ver": "第 2 轮",
+      "title": "待专家复核"
+    }
+  ],
+  "C": [
+    {
+      "index": 1,
+      "edge": "start",
+      "node": "source",
+      "ver": "第 1 轮",
+      "title": "研究材料"
+    },
+    {
+      "index": 2,
+      "edge": "fork",
+      "node": "task",
+      "ver": "第 1 轮",
+      "title": "公开题目"
+    },
+    {
+      "index": 3,
+      "edge": "fork",
+      "node": "reference",
+      "ver": "第 1 轮",
+      "title": "私有判据"
+    },
+    {
+      "index": 4,
+      "edge": "solve",
+      "node": "solver",
+      "ver": "第 1 轮",
+      "title": "匹配原稿"
+    },
+    {
+      "index": 5,
+      "edge": "solve",
+      "node": "solver",
+      "ver": "第 1 轮",
+      "title": "置换一个段落"
+    },
+    {
+      "index": 6,
+      "edge": "merge",
+      "node": "evaluation",
+      "ver": "第 1 轮",
+      "title": "重做解答"
+    },
+    {
+      "index": 7,
+      "edge": "resubmit",
+      "node": "evaluation",
+      "ver": "第 1 轮",
+      "title": "只退回解答"
+    },
+    {
+      "index": 8,
+      "edge": "retry",
+      "node": "solver",
+      "ver": "第 2 轮",
+      "title": "新会话重新试做"
+    },
+    {
+      "index": 9,
+      "edge": "merge",
+      "node": "evaluation",
+      "ver": "第 2 轮",
+      "title": "待专家复核"
+    },
+    {
+      "index": 10,
+      "edge": "escalate",
+      "node": "expert",
+      "ver": "第 2 轮",
+      "title": "待专家复核"
+    }
+  ],
+  "A": [
+    {
+      "index": 1,
+      "edge": "start",
+      "node": "source",
+      "ver": "第 1 轮",
+      "title": "研究材料"
+    },
+    {
+      "index": 2,
+      "edge": "fork",
+      "node": "task",
+      "ver": "第 1 轮",
+      "title": "公开题目"
+    },
+    {
+      "index": 3,
+      "edge": "fork",
+      "node": "reference",
+      "ver": "第 1 轮",
+      "title": "私有判据"
+    },
+    {
+      "index": 4,
+      "edge": "solve",
+      "node": "solver",
+      "ver": "第 1 轮",
+      "title": "从公开材料独立试做"
+    },
+    {
+      "index": 5,
+      "edge": "merge",
+      "node": "evaluation",
+      "ver": "第 1 轮",
+      "title": "待专家复核"
+    },
+    {
+      "index": 6,
+      "edge": "escalate",
+      "node": "expert",
+      "ver": "第 1 轮",
+      "title": "待专家复核"
+    }
+  ]
+}

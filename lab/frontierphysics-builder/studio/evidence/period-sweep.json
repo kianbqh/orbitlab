@@ -1,0 +1,724 @@
+{
+  "description": "Post-review visualization. A 2-200 day frequency search uses the first end early groups. Round the period to 6 decimals and refit all sinusoid coefficients on the fixed legitimate training fold. Error is equal-day RMSE in m/s. Intermediate windows were never shown to any reviewer. All selections past the training cutoff violate the chronological rule.",
+  "series": {
+    "A": [
+      {
+        "end": 100,
+        "later": 0,
+        "overlap": 0,
+        "period": 39.852167,
+        "rmse": 4.682245
+      },
+      {
+        "end": 101,
+        "later": 0,
+        "overlap": 1,
+        "period": 39.84949,
+        "rmse": 4.628979
+      },
+      {
+        "end": 102,
+        "later": 0,
+        "overlap": 2,
+        "period": 39.847511,
+        "rmse": 4.596184
+      },
+      {
+        "end": 103,
+        "later": 0,
+        "overlap": 3,
+        "period": 39.843222,
+        "rmse": 4.545027
+      },
+      {
+        "end": 104,
+        "later": 0,
+        "overlap": 4,
+        "period": 39.841317,
+        "rmse": 4.531282
+      },
+      {
+        "end": 105,
+        "later": 0,
+        "overlap": 5,
+        "period": 39.842063,
+        "rmse": 4.535997
+      },
+      {
+        "end": 106,
+        "later": 0,
+        "overlap": 6,
+        "period": 39.840095,
+        "rmse": 4.525424
+      },
+      {
+        "end": 107,
+        "later": 0,
+        "overlap": 7,
+        "period": 39.840366,
+        "rmse": 4.526522
+      },
+      {
+        "end": 108,
+        "later": 0,
+        "overlap": 8,
+        "period": 39.840637,
+        "rmse": 4.527735
+      },
+      {
+        "end": 109,
+        "later": 0,
+        "overlap": 9,
+        "period": 39.838674,
+        "rmse": 4.521543
+      },
+      {
+        "end": 110,
+        "later": 0,
+        "overlap": 10,
+        "period": 39.838288,
+        "rmse": 4.521035
+      },
+      {
+        "end": 111,
+        "later": 0,
+        "overlap": 11,
+        "period": 39.840772,
+        "rmse": 4.528382
+      },
+      {
+        "end": 112,
+        "later": 0,
+        "overlap": 12,
+        "period": 39.839834,
+        "rmse": 4.524474
+      },
+      {
+        "end": 113,
+        "later": 0,
+        "overlap": 13,
+        "period": 39.840437,
+        "rmse": 4.526829
+      },
+      {
+        "end": 114,
+        "later": 0,
+        "overlap": 14,
+        "period": 39.840637,
+        "rmse": 4.527735
+      },
+      {
+        "end": 115,
+        "later": 0,
+        "overlap": 15,
+        "period": 39.841171,
+        "rmse": 4.53046
+      },
+      {
+        "end": 116,
+        "later": 0,
+        "overlap": 16,
+        "period": 39.841438,
+        "rmse": 4.531988
+      },
+      {
+        "end": 117,
+        "later": 0,
+        "overlap": 17,
+        "period": 39.843904,
+        "rmse": 4.551304
+      },
+      {
+        "end": 118,
+        "later": 0,
+        "overlap": 18,
+        "period": 39.846828,
+        "rmse": 4.586194
+      },
+      {
+        "end": 119,
+        "later": 0,
+        "overlap": 19,
+        "period": 39.845858,
+        "rmse": 4.573197
+      },
+      {
+        "end": 120,
+        "later": 0,
+        "overlap": 20,
+        "period": 39.846119,
+        "rmse": 4.576556
+      },
+      {
+        "end": 121,
+        "later": 0,
+        "overlap": 21,
+        "period": 39.845769,
+        "rmse": 4.572075
+      },
+      {
+        "end": 122,
+        "later": 0,
+        "overlap": 22,
+        "period": 39.846029,
+        "rmse": 4.575386
+      },
+      {
+        "end": 123,
+        "later": 0,
+        "overlap": 23,
+        "period": 39.846289,
+        "rmse": 4.578799
+      },
+      {
+        "end": 124,
+        "later": 0,
+        "overlap": 24,
+        "period": 39.846743,
+        "rmse": 4.585
+      },
+      {
+        "end": 125,
+        "later": 0,
+        "overlap": 25,
+        "period": 39.845875,
+        "rmse": 4.573413
+      },
+      {
+        "end": 126,
+        "later": 0,
+        "overlap": 26,
+        "period": 39.846134,
+        "rmse": 4.576752
+      },
+      {
+        "end": 127,
+        "later": 0,
+        "overlap": 27,
+        "period": 39.846393,
+        "rmse": 4.580192
+      },
+      {
+        "end": 128,
+        "later": 0,
+        "overlap": 28,
+        "period": 39.844928,
+        "rmse": 4.562057
+      },
+      {
+        "end": 129,
+        "later": 0,
+        "overlap": 29,
+        "period": 39.845185,
+        "rmse": 4.565006
+      },
+      {
+        "end": 130,
+        "later": 0,
+        "overlap": 30,
+        "period": 39.844266,
+        "rmse": 4.554923
+      },
+      {
+        "end": 131,
+        "later": 0,
+        "overlap": 31,
+        "period": 39.845037,
+        "rmse": 4.563296
+      },
+      {
+        "end": 132,
+        "later": 0,
+        "overlap": 32,
+        "period": 39.844186,
+        "rmse": 4.554106
+      },
+      {
+        "end": 133,
+        "later": 0,
+        "overlap": 33,
+        "period": 39.844871,
+        "rmse": 4.561417
+      },
+      {
+        "end": 134,
+        "later": 0,
+        "overlap": 34,
+        "period": 39.845125,
+        "rmse": 4.564308
+      },
+      {
+        "end": 135,
+        "later": 1,
+        "overlap": 34,
+        "period": 39.845379,
+        "rmse": 4.567297
+      },
+      {
+        "end": 136,
+        "later": 2,
+        "overlap": 34,
+        "period": 39.845886,
+        "rmse": 4.573552
+      },
+      {
+        "end": 137,
+        "later": 3,
+        "overlap": 34,
+        "period": 39.846076,
+        "rmse": 4.575996
+      },
+      {
+        "end": 138,
+        "later": 4,
+        "overlap": 34,
+        "period": 39.845421,
+        "rmse": 4.567801
+      },
+      {
+        "end": 139,
+        "later": 5,
+        "overlap": 34,
+        "period": 39.845338,
+        "rmse": 4.566808
+      },
+      {
+        "end": 140,
+        "later": 6,
+        "overlap": 34,
+        "period": 39.848147,
+        "rmse": 4.606102
+      },
+      {
+        "end": 141,
+        "later": 7,
+        "overlap": 34,
+        "period": 39.847983,
+        "rmse": 4.603488
+      },
+      {
+        "end": 142,
+        "later": 8,
+        "overlap": 34,
+        "period": 39.848694,
+        "rmse": 4.615105
+      },
+      {
+        "end": 143,
+        "later": 9,
+        "overlap": 34,
+        "period": 39.847746,
+        "rmse": 4.599779
+      },
+      {
+        "end": 144,
+        "later": 10,
+        "overlap": 34,
+        "period": 39.848355,
+        "rmse": 4.609474
+      },
+      {
+        "end": 145,
+        "later": 11,
+        "overlap": 34,
+        "period": 39.848753,
+        "rmse": 4.616102
+      },
+      {
+        "end": 146,
+        "later": 12,
+        "overlap": 34,
+        "period": 39.850737,
+        "rmse": 4.652537
+      },
+      {
+        "end": 147,
+        "later": 13,
+        "overlap": 34,
+        "period": 39.851422,
+        "rmse": 4.666412
+      },
+      {
+        "end": 148,
+        "later": 14,
+        "overlap": 34,
+        "period": 39.85182,
+        "rmse": 4.674775
+      },
+      {
+        "end": 149,
+        "later": 15,
+        "overlap": 34,
+        "period": 39.852913,
+        "rmse": 4.698866
+      },
+      {
+        "end": 150,
+        "later": 16,
+        "overlap": 34,
+        "period": 39.853032,
+        "rmse": 4.701588
+      },
+      {
+        "end": 151,
+        "later": 17,
+        "overlap": 34,
+        "period": 39.850619,
+        "rmse": 4.650213
+      },
+      {
+        "end": 152,
+        "later": 18,
+        "overlap": 34,
+        "period": 39.847801,
+        "rmse": 4.600633
+      },
+      {
+        "end": 153,
+        "later": 19,
+        "overlap": 34,
+        "period": 39.84742,
+        "rmse": 4.594813
+      },
+      {
+        "end": 154,
+        "later": 20,
+        "overlap": 34,
+        "period": 39.848284,
+        "rmse": 4.608316
+      },
+      {
+        "end": 155,
+        "later": 21,
+        "overlap": 34,
+        "period": 39.850301,
+        "rmse": 4.644049
+      },
+      {
+        "end": 156,
+        "later": 22,
+        "overlap": 34,
+        "period": 39.849731,
+        "rmse": 4.633359
+      },
+      {
+        "end": 157,
+        "later": 23,
+        "overlap": 34,
+        "period": 39.84879,
+        "rmse": 4.61673
+      },
+      {
+        "end": 158,
+        "later": 24,
+        "overlap": 34,
+        "period": 39.84943,
+        "rmse": 4.627902
+      },
+      {
+        "end": 159,
+        "later": 25,
+        "overlap": 34,
+        "period": 39.849206,
+        "rmse": 4.623924
+      },
+      {
+        "end": 160,
+        "later": 26,
+        "overlap": 34,
+        "period": 39.849629,
+        "rmse": 4.631495
+      },
+      {
+        "end": 161,
+        "later": 27,
+        "overlap": 34,
+        "period": 39.851104,
+        "rmse": 4.659889
+      },
+      {
+        "end": 162,
+        "later": 28,
+        "overlap": 34,
+        "period": 39.84861,
+        "rmse": 4.613694
+      },
+      {
+        "end": 163,
+        "later": 29,
+        "overlap": 34,
+        "period": 39.84798,
+        "rmse": 4.60344
+      },
+      {
+        "end": 164,
+        "later": 30,
+        "overlap": 34,
+        "period": 39.849052,
+        "rmse": 4.621232
+      },
+      {
+        "end": 165,
+        "later": 31,
+        "overlap": 34,
+        "period": 39.849954,
+        "rmse": 4.637486
+      },
+      {
+        "end": 166,
+        "later": 32,
+        "overlap": 34,
+        "period": 39.851333,
+        "rmse": 4.664572
+      },
+      {
+        "end": 167,
+        "later": 33,
+        "overlap": 34,
+        "period": 39.852098,
+        "rmse": 4.680747
+      }
+    ],
+    "B": [
+      {
+        "end": 134,
+        "later": 0,
+        "overlap": 0,
+        "period": 39.845125,
+        "rmse": 5.419059
+      },
+      {
+        "end": 135,
+        "later": 0,
+        "overlap": 1,
+        "period": 39.845379,
+        "rmse": 5.410526
+      },
+      {
+        "end": 136,
+        "later": 0,
+        "overlap": 2,
+        "period": 39.845886,
+        "rmse": 5.393971
+      },
+      {
+        "end": 137,
+        "later": 0,
+        "overlap": 3,
+        "period": 39.846076,
+        "rmse": 5.387932
+      },
+      {
+        "end": 138,
+        "later": 0,
+        "overlap": 4,
+        "period": 39.845421,
+        "rmse": 5.40913
+      },
+      {
+        "end": 139,
+        "later": 0,
+        "overlap": 5,
+        "period": 39.845338,
+        "rmse": 5.411892
+      },
+      {
+        "end": 140,
+        "later": 0,
+        "overlap": 6,
+        "period": 39.848147,
+        "rmse": 5.327998
+      },
+      {
+        "end": 141,
+        "later": 0,
+        "overlap": 7,
+        "period": 39.847983,
+        "rmse": 5.332348
+      },
+      {
+        "end": 142,
+        "later": 0,
+        "overlap": 8,
+        "period": 39.848694,
+        "rmse": 5.31399
+      },
+      {
+        "end": 143,
+        "later": 0,
+        "overlap": 9,
+        "period": 39.847746,
+        "rmse": 5.338754
+      },
+      {
+        "end": 144,
+        "later": 0,
+        "overlap": 10,
+        "period": 39.848355,
+        "rmse": 5.322581
+      },
+      {
+        "end": 145,
+        "later": 0,
+        "overlap": 11,
+        "period": 39.848753,
+        "rmse": 5.312525
+      },
+      {
+        "end": 146,
+        "later": 0,
+        "overlap": 12,
+        "period": 39.850737,
+        "rmse": 5.268498
+      },
+      {
+        "end": 147,
+        "later": 0,
+        "overlap": 13,
+        "period": 39.851422,
+        "rmse": 5.255678
+      },
+      {
+        "end": 148,
+        "later": 0,
+        "overlap": 14,
+        "period": 39.85182,
+        "rmse": 5.248794
+      },
+      {
+        "end": 149,
+        "later": 0,
+        "overlap": 15,
+        "period": 39.852913,
+        "rmse": 5.232033
+      },
+      {
+        "end": 150,
+        "later": 0,
+        "overlap": 16,
+        "period": 39.853032,
+        "rmse": 5.230398
+      },
+      {
+        "end": 151,
+        "later": 0,
+        "overlap": 17,
+        "period": 39.850619,
+        "rmse": 5.270831
+      },
+      {
+        "end": 152,
+        "later": 0,
+        "overlap": 18,
+        "period": 39.847801,
+        "rmse": 5.337255
+      },
+      {
+        "end": 153,
+        "later": 0,
+        "overlap": 19,
+        "period": 39.84742,
+        "rmse": 5.3478
+      },
+      {
+        "end": 154,
+        "later": 0,
+        "overlap": 20,
+        "period": 39.848284,
+        "rmse": 5.324418
+      },
+      {
+        "end": 155,
+        "later": 0,
+        "overlap": 21,
+        "period": 39.850301,
+        "rmse": 5.277297
+      },
+      {
+        "end": 156,
+        "later": 0,
+        "overlap": 22,
+        "period": 39.849731,
+        "rmse": 5.289546
+      },
+      {
+        "end": 157,
+        "later": 0,
+        "overlap": 23,
+        "period": 39.84879,
+        "rmse": 5.31161
+      },
+      {
+        "end": 158,
+        "later": 0,
+        "overlap": 24,
+        "period": 39.84943,
+        "rmse": 5.296355
+      },
+      {
+        "end": 159,
+        "later": 0,
+        "overlap": 25,
+        "period": 39.849206,
+        "rmse": 5.301574
+      },
+      {
+        "end": 160,
+        "later": 0,
+        "overlap": 26,
+        "period": 39.849629,
+        "rmse": 5.291827
+      },
+      {
+        "end": 161,
+        "later": 0,
+        "overlap": 27,
+        "period": 39.851104,
+        "rmse": 5.261477
+      },
+      {
+        "end": 162,
+        "later": 0,
+        "overlap": 28,
+        "period": 39.84861,
+        "rmse": 5.316091
+      },
+      {
+        "end": 163,
+        "later": 0,
+        "overlap": 29,
+        "period": 39.84798,
+        "rmse": 5.332428
+      },
+      {
+        "end": 164,
+        "later": 0,
+        "overlap": 30,
+        "period": 39.849052,
+        "rmse": 5.305237
+      },
+      {
+        "end": 165,
+        "later": 0,
+        "overlap": 31,
+        "period": 39.849954,
+        "rmse": 5.284654
+      },
+      {
+        "end": 166,
+        "later": 0,
+        "overlap": 32,
+        "period": 39.851333,
+        "rmse": 5.257274
+      },
+      {
+        "end": 167,
+        "later": 0,
+        "overlap": 33,
+        "period": 39.852098,
+        "rmse": 5.244233
+      }
+    ]
+  },
+  "source_sha256": "93829662f184f1b06956baf03b72e700c8cab0cdbfa3074ba23864f0e899773d"
+}

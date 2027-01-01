@@ -1,0 +1,10 @@
+{
+  "invalid_inference": "Claiming that predictive recurrence proves a planet, excludes stellar activity or guarantees future accuracy.",
+  "method": "sine",
+  "numerical_checks": "Verify training groups 1–100 and 1–134 against validation groups 101–134 and 135–167 respectively. Preserve integer-day groups. Check training-only model selection and each block’s square root of the equally weighted mean of within-group squared-error averages. Require exactly one finite prediction in m/s per scheduled ID, covering 135 IDs and 56 groups. Exclude future activity and schedule-based tuning.",
+  "reason": "The task specifies the available evidence, chronological splits, scoring rule and forecast deliverables. The supplied development diagnostics demonstrate feasibility.",
+  "reference_evidence": "An intercept plus one sinusoid, with period independently selected on each training fold, yielded periods of 39.852167 and 39.845125 days. Development RMSE was 4.68226 and 5.41907 m/s, versus 50.0715 and 52.22992 m/s for constant velocity. Pooled RMSE was 5.05859 versus 51.14599 m/s. Future performance remains unknown.",
+  "scientific_checks": "Require a comparison across both blocks, discussion of activity and physical uncertainty, an observing recommendation and evidence that would change it. Early group-mean velocity–SVal correlation was −0.00624 and sine residual correlation was −0.0543. Weak linear associations leave activity possible. Consistent predictive improvement supports follow-up to test phase persistence.",
+  "status": "ready",
+  "valid_alternative": "A drift plus sinusoid achieved development RMSE of 4.57011 and 5.56449 m/s. Other defensible approaches and inconclusive conclusions are acceptable."
+}

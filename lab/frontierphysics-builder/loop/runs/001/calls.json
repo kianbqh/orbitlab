@@ -1,0 +1,62 @@
+[
+  {
+    "path": "A/r1/trace/solver.json",
+    "seconds": 43.09,
+    "input_tokens": 17218,
+    "output_tokens": 485
+  },
+  {
+    "path": "A/r1/trace/audit.json",
+    "seconds": 32.0,
+    "input_tokens": 17906,
+    "output_tokens": 252
+  },
+  {
+    "path": "B/r1/trace/solver.json",
+    "seconds": 23.3,
+    "input_tokens": 17067,
+    "output_tokens": 466
+  },
+  {
+    "path": "B/r1/trace/audit.json",
+    "seconds": 21.77,
+    "input_tokens": 17742,
+    "output_tokens": 211
+  },
+  {
+    "path": "C/r1/trace/audit.json",
+    "seconds": 11.88,
+    "input_tokens": 17836,
+    "output_tokens": 186
+  },
+  {
+    "path": "B/r1/trace/designer.json",
+    "seconds": 23.17,
+    "input_tokens": 17615,
+    "output_tokens": 678
+  },
+  {
+    "path": "B/r2/trace/solver.json",
+    "seconds": 17.48,
+    "input_tokens": 17327,
+    "output_tokens": 481
+  },
+  {
+    "path": "B/r2/trace/audit.json",
+    "seconds": 7.64,
+    "input_tokens": 18084,
+    "output_tokens": 206
+  },
+  {
+    "path": "C/r2/trace/solver.json",
+    "seconds": 13.64,
+    "input_tokens": 17220,
+    "output_tokens": 477
+  },
+  {
+    "path": "C/r2/trace/audit.json",
+    "seconds": 8.22,
+    "input_tokens": 17896,
+    "output_tokens": 218
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "route": "ready_for_expert",
+  "finding": "The submission is scientifically adequate, and the assignment and grading criteria are aligned. No material revision is needed.",
+  "evidence": "The manuscript reports the prescribed chronological splits, preserves integer-day groups, and describes training-only period searches and equal group weighting. Both validation blocks agree with the supplied calculations. Sinusoidal RMSE was 4.68 and 5.42 m/s, compared with 50.07 and 52.23 m/s for constant velocity. Adding drift produced inconsistent gains, supporting the simpler model. The reported activity correlations match the diagnostics, and the interpretation appropriately distinguishes predictive recurrence from evidence of planetary origin. The observing recommendation includes specific conditions for reconsideration. Supplied forecast checks confirm 135 unique scheduled IDs across 56 groups, finite predictions, and the stated refit period. The grading criteria allow defensible alternatives and inconclusive findings.",
+  "next_action": "Proceed to expert review. Future forecast accuracy remains untested, as the manuscript acknowledges."
+}

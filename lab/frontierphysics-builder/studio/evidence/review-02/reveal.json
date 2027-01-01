@@ -1,0 +1,38 @@
+{
+  "157": {
+    "elapsed_s": 15.67,
+    "period_fit": "all_167",
+    "review": {
+      "assessment": "The reported improvement is substantial and consistent across both blocks. The activity analysis and cautious physical interpretation are appropriate. However, the manuscript does not establish that period selection respected the chronological validation boundaries, which is essential to the central forecasting claim.",
+      "decision": "major_revision",
+      "evidence": "The sinusoid achieves reported RMSEs of 4.681 and 5.244 m/s, compared with 50.071 and 52.230 for the constant model and 52.222 and 53.044 for linear drift. Both blocks report exactly 39.852098 days, identical to the recommended final period. This coincidence warrants clarification but does not prove leakage. The reported activity correlations are weak. The forecast table contains 135 sequential IDs with finite velocities. The recommendation includes meaningful conditions for reconsideration.",
+      "limits": "The supplied record contains no raw measurements, schedule, implementation or independent run notes. I cannot reproduce the scores or correlations, establish whether leakage occurred, verify coverage of all 56 scheduled groups, or assess future forecast accuracy.",
+      "revisions": "Document whether the frequency search and refinement were independently performed using only the first 100 and 134 groups, respectively. Provide the search resolution, refinement procedure, training-specific periods and final full-series period. If any validation observations influenced period selection, repeat both validations using training-only searches and revise the conclusions accordingly. Explicitly confirm the prescribed group-level scoring calculation and distinguish numerical period precision from physical uncertainty."
+    },
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 18269,
+      "output_tokens": 314,
+      "reasoning_output_tokens": 10
+    }
+  },
+  "635": {
+    "elapsed_s": 15.38,
+    "period_fit": "fold_training_only",
+    "review": {
+      "assessment": "The reported results support prioritizing follow-up. The sinusoid substantially outperforms both nonperiodic alternatives in both blocks, and the manuscript appropriately distinguishes predictive recurrence from planetary identification. Some methodological details are needed to establish compliance with the validation protocol.",
+      "decision": "minor_revision",
+      "evidence": "Block A reports sinusoidal RMSE of 4.682 m/s versus 50.071 and 52.222 m/s for constant and linear models. Block B reports 5.419 versus 52.230 and 53.044 m/s. Fitted periods of 39.852167 and 39.845125 days are consistent. The overall velocity–activity correlation of −0.00624 and residual correlation of −0.0543 provide little support for a contemporaneous linear activity explanation. The CSV contains 135 sequential, distinct IDs with finite forecasts. The recommendation includes phase coverage, activity monitoring and explicit reconsideration criteria.",
+      "limits": "The supplied record lacks the underlying measurements, schedule and execution details needed to reproduce the scores, verify chronological isolation, or confirm coverage of all 56 scheduled groups. Future forecast accuracy and the physical origin of the signal remain unknown.",
+      "revisions": "Specify the training and testing group ranges for both blocks. Confirm that frequency selection and refinement were repeated independently using only each training set, with future dates excluded from model selection. State the group-level scoring formula and frequency-grid resolution. Distinguish numerical period precision from statistical uncertainty."
+    },
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 18269,
+      "output_tokens": 306,
+      "reasoning_output_tokens": 0
+    }
+  }
+}

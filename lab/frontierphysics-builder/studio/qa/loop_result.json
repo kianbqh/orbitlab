@@ -1,0 +1,12 @@
+{
+  "passed": [
+    "23 viewports in Chinese and English, reduced motion and phone detail dialogs",
+    "Real offline replay from server, all 37 events preserved, no live call",
+    "Six interactive nodes, all three paths, 7 diffs, exact receipt, no prior inputs, player and 75 loop artifacts"
+  ],
+  "issues": [],
+  "posts": [
+    "loop_verify"
+  ],
+  "digest": "1228a1f9396b7af237f44658f7cfd583d37fd1ac1c98fa34a90161de95e444f9"
+}

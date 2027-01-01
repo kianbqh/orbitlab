@@ -1,0 +1,6 @@
+{
+  "route": "ready_for_expert",
+  "finding": "The submission is scientifically adequate, and the grading criteria are consistent with the released protocol. No material revision is needed.",
+  "evidence": "Both chronological folds preserve integer-day groups and use earlier training data. The reported sinusoidal RMSEs of 4.68 and 5.42 m/s agree with the supplied calculations, compared with 50.07 and 52.23 m/s for constant velocity. The pooled improvement is approximately 90%. The fitted periods and activity correlations also match the diagnostics. The manuscript appropriately limits its activity inference, acknowledges uncertainty about planetary origin, and gives a concrete observing recommendation with conditions for reconsideration. Supplied forecast checks confirm 135 unique scheduled IDs across 56 groups, finite predictions, and the matching refit period. The criteria permit defensible alternative methods and inconclusive findings.",
+  "next_action": "Proceed to expert review. No additional calculations or revisions are required on the supplied evidence."
+}

@@ -1,0 +1,6 @@
+{
+  "route": "revise_task",
+  "finding": "The public assignment requires a velocity–activity correlation analysis that the released measurements cannot support. The submission otherwise meets the scientific and numerical requirements.",
+  "evidence": "The observations contain only time_days, rv_mps and err_mps. No stellar activity indicator is available. The manuscript correctly identifies this limitation and avoids excluding stellar activity or claiming an orbital origin. Its validation scores and fitted periods agree with the supplied diagnostics, and the forecast checks confirm 135 unique, finite predictions covering all 56 scheduled groups. The private criteria require discussion of activity and physical uncertainty, which the manuscript provides.",
+  "next_action": "Revise the public assignment to require discussion of stellar activity as a competing explanation and whether the available measurements permit correlation analysis. Alternatively, supply appropriate early activity indicators if quantitative analysis is essential. No submission revision is needed under the first option."
+}

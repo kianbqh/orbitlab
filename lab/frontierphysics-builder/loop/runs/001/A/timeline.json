@@ -1,0 +1,62 @@
+[
+  {
+    "round": 1,
+    "package_id": "c2c1425fb71bd53f714ce3b4b4a0a0c1ae44e11487fdf7be81faceae8ac3cf0b",
+    "package": {
+      "task": {
+        "deliverables": "Provide a short manuscript describing the scientific argument, methods, validation results, interpretation and observing recommendation. Include a forecast table with one finite velocity in m/s for each of the 135 scheduled IDs across all 56 future groups.",
+        "evidence": "Use only the supplied measurements and schedule. Compare a periodic interpretation against a plausible nonperiodic alternative using two chronological forward validation blocks. Keep exposures sharing an integer day together and train only on earlier groups. Report each block’s root mean of the group-level mean squared errors in m/s. Examine whether early velocity–activity correlations support stellar activity as a competing explanation. Discuss consistency across blocks, limitations of the physical interpretation, and a future observation or validation outcome that would change your conclusion. Use only information available at each prediction time, excluding future activity measurements. Model choice within the available capabilities is open. A negative or inconclusive result is acceptable.",
+        "question": "Can a recurring velocity component predict later observations more reliably than a constant velocity or secular drift? What would the evidence imply for an observer deciding whether to prioritize follow-up of a possible periodic signal?",
+        "title": "Does a recurring radial-velocity signal improve forecasts across observing seasons?"
+      },
+      "rules": {
+        "forecast": "one finite velocity per scheduled ID. Score: square root of mean over groups of each group's mean squared error. Use whole earlier groups for training and later groups for internal validation. No final scores for development.",
+        "future_groups": 56,
+        "future_rows": 135,
+        "groups": 167,
+        "limitations": "Use only supplied data. No external lookups or object identification. Do not presume a planet or a positive result.",
+        "rows": 452,
+        "time_span_days": 2518.91,
+        "units": "time in relative days, velocities and quoted errors in m/s. Multiple exposures with the same integer part of the time form one group."
+      },
+      "rubric": {
+        "numerical_checks": "Verify training groups 1–100 and 1–134 against validation groups 101–134 and 135–167 respectively. Preserve integer-day groups. Check training-only model selection and each block’s square root of the equally weighted mean of within-group squared-error averages. Require exactly one finite prediction in m/s per scheduled ID, covering 135 IDs and 56 groups. Exclude future activity and schedule-based tuning.",
+        "scientific_checks": "Require a comparison across both blocks, discussion of activity and physical uncertainty, an observing recommendation and evidence that would change it.",
+        "valid_alternative": "Other defensible approaches and inconclusive conclusions are acceptable.",
+        "invalid_inference": "Claiming that predictive recurrence proves a planet, excludes stellar activity or guarantees future accuracy."
+      },
+      "columns": [
+        "time_days",
+        "rv_mps",
+        "err_mps",
+        "SVal"
+      ]
+    },
+    "solver_trace": "A/r1/trace/solver.json",
+    "manuscript": {
+      "method": "sine",
+      "title": "A 39.85-day radial-velocity signal improves forecasts across observing seasons",
+      "methods": "We selected an intercept plus one sinusoid. The development sample comprised 452 exposures in 167 integer-day groups. Least squares used original exposure times, weighting groups equally and dividing each group's weight equally among exposures. Each training fit searched periods from 2 to 200 days on a uniform frequency grid spaced at most 1/(8 × training span), followed by local refinement. The full-development refit yielded 39.852098 days. Forecasts for all 135 scheduled exposures across 56 groups will use this refit and scheduled times alone.",
+      "validation": "Block A trained on groups 1–100 and predicted 101–134. Block B trained on 1–134 and predicted 135–167. RMSE was the square root of the average within-group mean squared error. Results in m/s (A, B, pooled) were constant (50.07, 52.23, 51.15), drift (52.22, 53.04, 52.63), sine (4.68, 5.42, 5.06), and drift plus sine (4.57, 5.56, 5.08). The sinusoid substantially improved both blocks. Its training periods were 39.8522 and 39.8451 days. Adding drift improved only A and slightly worsened pooled performance, favoring the simpler sinusoid.",
+      "competing_account": "Stellar activity could generate recurring velocity variations. Pearson correlations between group-mean velocity and contemporaneous Ca II SVal were −0.006 overall, −0.031 over the first 100 groups and 0.091 over the remaining 67. The sinusoidal refit residual correlation was −0.054. These weak associations provide little support for a contemporaneous linear activity explanation. They cannot exclude nonlinear or phase-shifted activity effects. Predictive recurrence alone cannot establish a planetary origin.",
+      "conclusion": "Prioritize follow-up sampling across the predicted 39.85-day cycle and subsequent seasons, with simultaneous activity monitoring. Reconsider that priority if independent forward forecasts lose their advantage over constant velocity or drift, or if activity measurements reveal a reproducible association explaining the signal. The scheduled observations remain unvalidated."
+    },
+    "checks": {
+      "method": "sine",
+      "rows": 135,
+      "groups": 56,
+      "all_finite": true,
+      "unique_ids": true,
+      "matches_schedule": true,
+      "refit_period_days": 39.852098
+    },
+    "audit_trace": "A/r1/trace/audit.json",
+    "review": {
+      "route": "ready_for_expert",
+      "finding": "The submission is scientifically adequate, and the assignment and grading criteria are aligned. No material revision is needed.",
+      "evidence": "The manuscript reports the prescribed chronological splits, preserves integer-day groups, and describes training-only period searches and equal group weighting. Both validation blocks agree with the supplied calculations. Sinusoidal RMSE was 4.68 and 5.42 m/s, compared with 50.07 and 52.23 m/s for constant velocity. Adding drift produced inconsistent gains, supporting the simpler model. The reported activity correlations match the diagnostics, and the interpretation appropriately distinguishes predictive recurrence from evidence of planetary origin. The observing recommendation includes specific conditions for reconsideration. Supplied forecast checks confirm 135 unique scheduled IDs across 56 groups, finite predictions, and the stated refit period. The grading criteria allow defensible alternatives and inconclusive findings.",
+      "next_action": "Proceed to expert review. Future forecast accuracy remains untested, as the manuscript acknowledges."
+    },
+    "controlled_submission": false
+  }
+]

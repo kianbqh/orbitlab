@@ -1,0 +1,37 @@
+# Machine-specific state, credentials and local source data
+/.runtime/
+/.venv/
+/tmp/
+/notes/
+.bridge/
+.codex/
+.env
+.env.*
+auth.json
+*.pem
+*.key
+*.log
+MEMORY.md
+cfa.txt
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Only the prepared, recorded study belongs in version control.
+**/runs/*
+!**/runs/001/
+/output/*
+!/output/FrontierPhysics-Studio.html
+!/output/FrontierPhysics-Evidence.zip
+!/output/pdf/
+/output/pdf/*
+!/output/pdf/FrontierPhysics-Pilot-001.pdf
+/lab/frontierphysics-builder/studio/qa/*.png
+/lab/frontierphysics-builder/studio/qa/*.jpg

@@ -1,0 +1,6 @@
+{
+  "route": "ready_for_expert",
+  "finding": "The assessment is scientifically adequate and fair. The submission supports its forecasting conclusion while appropriately qualifying the physical interpretation.",
+  "evidence": "The reported training periods, validation splits, group-weighted RMSEs and activity correlations agree with the supplied calculations. The sinusoid reduces RMSE from 50.07 to 4.68 m/s in block A and from 52.23 to 5.42 m/s in block B relative to the constant model. Adding drift provides inconsistent benefits. The activity analysis accounts for repeated exposures and acknowledges seasonal sampling, temporal dependence and possible nonlinear or lagged responses. The manuscript appropriately leaves an orbital origin unconfirmed. Supplied forecast checks confirm 135 unique scheduled IDs across 56 groups, finite predictions and the stated full-development refit period. The grading criteria align with the public requirements and accommodate defensible alternative methods and conclusions.",
+  "next_action": "Proceed to expert review. No material revisions are required."
+}

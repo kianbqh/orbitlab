@@ -1,0 +1,10 @@
+# The saved evidence is checked byte for byte on each platform.
+* text=auto eol=lf
+*.cmd -text
+*.png binary
+*.pdf binary
+*.zip binary
+*.mp4 binary
+output/FrontierPhysics-Studio.html linguist-generated=true
+**/runs/001/** linguist-generated=true
+**/studio/evidence/** linguist-generated=true

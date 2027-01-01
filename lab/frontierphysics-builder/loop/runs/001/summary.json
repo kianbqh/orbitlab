@@ -1,0 +1,53 @@
+{
+  "design_hash": "eac57d5e8dd2aea021982f0fab4cfbf12e94aefd97214af1b7c925e6ef0e20d7",
+  "model": "gpt-6.3-astra",
+  "effort": "medium",
+  "budget": 23,
+  "calls": 10,
+  "usage": {
+    "input_tokens": 175911,
+    "output_tokens": 3660,
+    "seconds": 202.19
+  },
+  "cases": {
+    "A": {
+      "status": "ready_for_expert",
+      "expected_first": [
+        "ready_for_expert"
+      ],
+      "first_route_matches": true,
+      "observed_action_matches": true,
+      "recommended": true,
+      "task_and_rubric_unchanged": true,
+      "released_files_unchanged": true,
+      "n_rounds": 1
+    },
+    "B": {
+      "status": "ready_for_expert",
+      "expected_first": [
+        "revise_task",
+        "revise_package"
+      ],
+      "first_route_matches": true,
+      "observed_action_matches": true,
+      "recommended": true,
+      "task_and_rubric_unchanged": false,
+      "released_files_unchanged": false,
+      "n_rounds": 2
+    },
+    "C": {
+      "status": "ready_for_expert",
+      "expected_first": [
+        "redo_solution"
+      ],
+      "first_route_matches": true,
+      "observed_action_matches": true,
+      "recommended": true,
+      "task_and_rubric_unchanged": true,
+      "released_files_unchanged": true,
+      "n_rounds": 2
+    }
+  },
+  "expert_performed": false,
+  "holdout_used": false
+}

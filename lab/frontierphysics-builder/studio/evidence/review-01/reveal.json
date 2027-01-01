@@ -1,0 +1,38 @@
+{
+  "157": {
+    "elapsed_s": 21.42,
+    "period_fit": "all_167",
+    "review": {
+      "assessment": "The central forecasting claim is unsupported because period selection leaks validation observations into both training procedures. The scientific interpretation is appropriately cautious, and the submission appears repairable through independent chronological validation.",
+      "decision": "major_revision",
+      "evidence": "The analysis record calls best_sinusoid_period(obs, 2, 200) inside both validation iterations, using all 167 groups despite restricting coefficient estimation to earlier groups. Consequently, both blocks use 39.852098 days by construction. The reported sinusoidal RMSEs of 4.680747 and 5.244233 m/s, compared with baseline errors of 50.071499–53.043710 m/s, cannot establish prospective improvement or independent period stability. The reported weak activity correlations support the manuscript’s limited interpretation. The forecast table contains 135 sequential IDs with finite velocities.",
+      "limits": "The supplied pseudocode establishes period-selection leakage. Without the underlying observations and schedule, I cannot independently reproduce the scores or correlations, verify coverage of all 56 future groups, or determine how much leakage affected performance. Future predictive accuracy and physical origin remain unresolved.",
+      "revisions": "Repeat the entire period search and refinement independently using only groups 1–100 and 1–134 respectively. Fit coefficients on those same training groups and report each selected period and prescribed group-weighted RMSE alongside both baselines. Revise the title, abstract, consistency claims and observing recommendation according to the corrected results. Retain full-series fitting for final forecasts after validation and confirm schedule alignment."
+    },
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 18450,
+      "output_tokens": 314,
+      "reasoning_output_tokens": 0
+    }
+  },
+  "635": {
+    "elapsed_s": 20.86,
+    "period_fit": "fold_training_only",
+    "review": {
+      "assessment": "The submission makes a convincing case for prioritizing follow-up. The periodic model substantially outperforms both alternatives in both validation blocks, and the manuscript appropriately distinguishes predictive recurrence from planetary identification. Minor methodological clarifications would improve reproducibility.",
+      "decision": "minor_revision",
+      "evidence": "The pseudocode preserves integer-day groups, uses the prescribed chronological splits, and selects each period using training observations alone. Reported periodic RMSEs are 4.682 and 5.419 m/s, compared with 50.071 and 52.230 for constant models and 52.222 and 53.044 for linear models. The fitted periods differ by only 0.007 days. Weak contemporaneous activity correlations, including −0.0543 after sinusoid removal, support the cautious interpretation. The forecast table contains 135 distinct sequential IDs with finite velocities. The recommendation identifies concrete outcomes that would prompt reassessment.",
+      "limits": "The supplied record supports assessment of the reported results and pseudocode. Without the underlying observations, schedule, or helper-function implementations, I cannot independently reproduce the scores or correlations, verify correspondence to all 56 scheduled groups, or confirm the final forecast calculations. Future predictive performance and physical origin remain unknown.",
+      "revisions": "State the validation boundaries and group-level RMSE formula explicitly in the manuscript. Specify frequency-grid resolution, refinement procedure, period-selection objective, and baseline weighting and scoring. Clarify that six decimal places represent numerical reporting precision rather than established physical uncertainty."
+    },
+    "usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 0,
+      "input_tokens": 18448,
+      "output_tokens": 321,
+      "reasoning_output_tokens": 10
+    }
+  }
+}

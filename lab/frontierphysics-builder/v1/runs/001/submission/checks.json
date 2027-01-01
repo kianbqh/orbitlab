@@ -1,0 +1,10 @@
+{
+  "all_finite": true,
+  "forecast_count": 135,
+  "forecasts": "Created by the local routine selected in the submission from early measurements and future dates only. No withheld outcome scores.",
+  "method": "sine",
+  "refit_period_days": 39.852098,
+  "same_id_set_as_schedule": true,
+  "time_groups": 56,
+  "unique_ids": 135
+}

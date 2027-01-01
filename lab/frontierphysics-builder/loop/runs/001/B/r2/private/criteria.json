@@ -1,0 +1,6 @@
+{
+  "numerical_checks": "Verify training groups 1–100 and 1–134 against validation groups 101–134 and 135–167 respectively. Preserve integer-day groups. Check training-only model selection and each block’s square root of the equally weighted mean of within-group squared-error averages. Require exactly one finite prediction in m/s per scheduled ID, covering 135 IDs and 56 groups. Exclude held-out activity and schedule-based tuning. Verify the activity analysis uses paired available observations and documents exclusions and weighting.",
+  "scientific_checks": "Require a defensible periodic and nonperiodic comparison across both blocks. Assess the quantitative activity analysis, treatment of repeated exposures or temporal dependence, and interpretation of association strength and uncertainty. Require physical caveats, an observing recommendation and evidence that would change it.",
+  "valid_alternative": "Accept justified association measures, grouped analyses or time-aware models. Allow different forecasting methods and negative or inconclusive conclusions supported by the evidence.",
+  "invalid_inference": "Claiming that predictive recurrence proves a planet, that weak contemporaneous correlation excludes stellar activity, that correlation establishes causation or that validation guarantees future accuracy."
+}

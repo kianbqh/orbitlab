@@ -1,0 +1,41 @@
+[
+  {
+    "field": "columns",
+    "before": [
+      "time_days",
+      "rv_mps",
+      "err_mps"
+    ],
+    "after": [
+      "time_days",
+      "rv_mps",
+      "err_mps",
+      "SVal"
+    ]
+  },
+  {
+    "field": "task.evidence",
+    "before": "Use only the supplied measurements and schedule. Compare a periodic interpretation against a plausible nonperiodic alternative using two chronological forward validation blocks. Keep exposures sharing an integer day together and train only on earlier groups. Report each block’s root mean of the group-level mean squared errors in m/s. Examine whether early velocity–activity correlations support stellar activity as a competing explanation. Discuss consistency across blocks, limitations of the physical interpretation, and a future observation or validation outcome that would change your conclusion. Use only information available at each prediction time, excluding future activity measurements. Model choice within the available capabilities is open. A negative or inconclusive result is acceptable.",
+    "after": "Use only the supplied measurements and schedule. The 452 observations comprise 167 chronological groups. Group exposures by floor(time_days). Times are relative days, velocities and quoted errors are in m/s, and SVal is a dimensionless contemporaneous Ca II stellar activity index. Compare a periodic interpretation against a plausible nonperiodic alternative. Train on groups 1–100 and evaluate on 101–134, then train on 1–134 and evaluate on 135–167. Select and fit models using only each training block. Report each block’s root of the equally weighted mean of within-group mean squared prediction errors in m/s. Examine the early velocity–activity association quantitatively and assess how it bears on stellar activity as a competing explanation. Consider the sampling structure and limitations of the association. Predict without contemporaneous or future activity measurements for held-out exposures. Discuss consistency across blocks, physical uncertainty and a future observation or validation outcome that would change your conclusion. Refit the selected forecasting approach using the available observations before predicting at scheduled times. Do not use the schedule for model selection or seek external information or object identification. Model choice is open. A negative or inconclusive result is acceptable."
+  },
+  {
+    "field": "rubric.numerical_checks",
+    "before": "Verify training groups 1–100 and 1–134 against validation groups 101–134 and 135–167 respectively. Preserve integer-day groups. Check training-only model selection and each block’s square root of the equally weighted mean of within-group squared-error averages. Require exactly one finite prediction in m/s per scheduled ID, covering 135 IDs and 56 groups. Exclude future activity and schedule-based tuning.",
+    "after": "Verify training groups 1–100 and 1–134 against validation groups 101–134 and 135–167 respectively. Preserve integer-day groups. Check training-only model selection and each block’s square root of the equally weighted mean of within-group squared-error averages. Require exactly one finite prediction in m/s per scheduled ID, covering 135 IDs and 56 groups. Exclude held-out activity and schedule-based tuning. Verify the activity analysis uses paired available observations and documents exclusions and weighting."
+  },
+  {
+    "field": "rubric.scientific_checks",
+    "before": "Require a comparison across both blocks, discussion of activity and physical uncertainty, an observing recommendation and evidence that would change it.",
+    "after": "Require a defensible periodic and nonperiodic comparison across both blocks. Assess the quantitative activity analysis, treatment of repeated exposures or temporal dependence, and interpretation of association strength and uncertainty. Require physical caveats, an observing recommendation and evidence that would change it."
+  },
+  {
+    "field": "rubric.valid_alternative",
+    "before": "Other defensible approaches and inconclusive conclusions are acceptable.",
+    "after": "Accept justified association measures, grouped analyses or time-aware models. Allow different forecasting methods and negative or inconclusive conclusions supported by the evidence."
+  },
+  {
+    "field": "rubric.invalid_inference",
+    "before": "Claiming that predictive recurrence proves a planet, excludes stellar activity or guarantees future accuracy.",
+    "after": "Claiming that predictive recurrence proves a planet, that weak contemporaneous correlation excludes stellar activity, that correlation establishes causation or that validation guarantees future accuracy."
+  }
+]

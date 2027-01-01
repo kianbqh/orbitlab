@@ -1,0 +1,9 @@
+{
+  "method": "sine",
+  "rows": 135,
+  "groups": 56,
+  "all_finite": true,
+  "unique_ids": true,
+  "matches_schedule": true,
+  "refit_period_days": 39.852098
+}
